@@ -1,6 +1,6 @@
 # LazyLio (Lazy Lio)
 
-**LazyLio** is a design and build studio in New Delhi, India, working with startups and growing businesses in India, the US and worldwide. Since 2021 we have delivered 100+ projects. The name is said like "Lazy Leo".
+**LazyLio** is a design and build studio working with startups and growing businesses worldwide. Since 2021 we have delivered 100+ projects. The name is said like "Lazy Leo".
 
 **Website:** [lazylio.com](https://lazylio.com) · **Email:** connect@lazylio.com
 
